@@ -6,3 +6,5 @@
 
 
 First selected substrates for series 6 molecules elaborate findings from the lead compound (containing an isopentyl motif) and further explore extended hydrocarbon chains, both straight and branched. The starting set is also supplemented by cyclic/aromatic substrates to investigate inhibition potential against the fungal pathogen.
+
+The first round of assessment aims to evaluate and identify potent stuctures against M.mycetomatis in addition to the lead isopentyl containing ketoxime. 

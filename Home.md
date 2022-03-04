@@ -8,7 +8,7 @@ Welcome to the Series-6-Ketoximes wiki!
 
 ### Structure-Activity Relationships
 
-[[Biological Evaluation]]
+SAR analysis and series development
 
 ### Synthetic Chemistry
 [[Synthetic Chemistry Overview]]

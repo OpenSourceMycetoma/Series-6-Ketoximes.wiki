@@ -9,6 +9,8 @@ In terms of SAR, key structural parameters of a typical ketoxime analog include:
 
 Essential motif for any antifungal drug targeting CYP51 enzyme. The heme binding group of a molecule in which the lone pair of electrons from the Nitrogen atom coordinates binding to the of the enzyme which 
 
+<img width="272" alt="image" src="https://user-images.githubusercontent.com/44785501/156946532-54d8cc90-73d1-44f9-b97f-867ede04d9c1.png">
+
 
 **Linker region**
 In ketoximes,the linker region consists of only 1 carbon atom, -CH2 group . Linker region is important for the shape of the molecule and spatial arrangement of its main components. Key groups must be distanced apart to ensure proper fit to the binding pocket of CYP51 and to maximize drug potency.

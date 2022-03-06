@@ -1,1 +1,26 @@
 <img width="840" alt="image" src="https://user-images.githubusercontent.com/44785501/156780922-b000a700-866f-45a4-a666-2c887e390016.png">
+
+
+Identification of an active ketoxime EPL-BS0269 in the Epichem library and structural relation of ketoximes to fenarimols together with the previosly obtained knowledge on Series 1 has defined the main scaffold composition for future molecules.
+
+In terms of SAR, key structural parameters of a typical ketoxime analog include:
+
+**Heteroaromatic ring**
+
+Essential motif for any antifungal drug targeting CYP51 enzyme. The heme binding group of a molecule in which the lone pair of electrons from the Nitrogen atom coordinates binding to the of the enzyme which 
+
+
+**Linker region**
+In ketoximes,the linker region consists of only 1 carbon atom, -CH2 group . Linker region is important for the shape of the molecule and spatial arrangement of its main components. Key groups must be distanced apart to ensure proper fit to the binding pocket of CYP51 and to maximize drug potency.
+Literature sources suggest that the optimum linker atom range varies between 1-4 carbon atoms as is seen in many antifungal medicines.
+
+
+**2,4-disubstituted group**
+
+
+**Ketoxime moiety with a side chain (R)**
+
+Chemical moiety which defines inhibitory potential of a molecule by means of further interaction with the target. 
+Presence of a C=N within the ketoxime group gives rise to geometric isomerism and the synthesised product is always obtained as a mixture of E and Z isomers. 
+
+

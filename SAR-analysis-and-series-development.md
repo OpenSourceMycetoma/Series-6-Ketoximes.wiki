@@ -28,3 +28,7 @@ Chemical moiety which defines inhibitory potential of a molecule by means of fur
 Presence of a C=N within the ketoxime group gives rise to geometric isomerism and the synthesised product is always obtained as a mixture of E and Z isomers. 
 
 
+Rgerences
+Correia M., Hollenberg P. (2015) Inhibition of Cytochrome P450 Enzymes. In: Ortiz de Montellano P. (eds) Cytochrome P450. Springer, Cham. https://doi.org/10.1007/978-3-319-12108-6_5
+
+

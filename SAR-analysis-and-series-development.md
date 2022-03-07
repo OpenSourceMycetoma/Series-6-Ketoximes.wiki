@@ -5,9 +5,9 @@ Identification of an active ketoxime EPL-BS0269 in the Epichem library and struc
 
 In terms of SAR, key structural parameters of a typical ketoxime analog include:
 
-**Heteroaromatic ring**
+**Nitrogen containing Heteroaromatic ring**
 
-Essential motif for any antifungal drug targeting CYP51 enzyme. The heme binding group of a molecule in which the lone pair of electrons from the Nitrogen atom coordinates binding to the of the enzyme which 
+This is an essential motif for any antifungal drug targeting the CYP51 enzyme. The heme binding group of a molecule in which the lone pair of electrons from the nitrogen atom coordinates to the iron center of the enzyme (example PDB entries: 5tl8 and 7RY8)
 
 <img width="272" alt="image" src="https://user-images.githubusercontent.com/44785501/156946532-54d8cc90-73d1-44f9-b97f-867ede04d9c1.png">
 
@@ -19,6 +19,7 @@ Literature sources suggest that the optimum linker atom range varies between 1-4
 
 **2,4-disubstituted group**
 
+To be completed 
 
 **Ketoxime moiety with a side chain (R)**
 

@@ -7,7 +7,7 @@ In terms of SAR, key structural parameters of a typical ketoxime analog include:
 
 **Nitrogen containing heteroaromatic ring**
 
-Essential motif for any antifungal drug targeting CYP51 enzyme. The heme binding group of a molecule in which the lone pair of electrons from the Nitrogen atom coordinates ketoxime binding to the CYP51 active site. Under normal circumstances, molecular oxygen binds to the heme region, initiating a cascade of reactions leading to ergosterol biosynthesis. Acting by means of non-competitive reversible inhibition, nitrogenous heteroaromatic region specifically binds pentacoordinated heme Fe atom at the sixth coordination site within CYP51 binding pocket, thus impeding further catalytic cycle reactions.
+Essential motif for any antifungal drug targeting CYP51 enzyme. The heme binding group of a molecule in which the lone pair of electrons from the Nitrogen atom coordinates drug binding to the CYP51 active site. Under normal circumstances, molecular oxygen binds to the heme region, initiating a cascade of reactions leading to ergosterol biosynthesis. Acting by means of non-competitive reversible inhibition, nitrogenous heteroaromatic region specifically binds pentacoordinated heme Fe atom at the sixth coordination site within CYP51 binding pocket, thus impeding further catalytic cycle reactions.
 
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/44785501/157487575-f74876d7-4e0c-4efc-b923-487917a14214.png">
 

@@ -42,6 +42,7 @@ Presence of a C=N within the ketoxime group gives rise to geometric isomerism an
 
 
 References
+
 Correia M., Hollenberg P. (2015) Inhibition of Cytochrome P450 Enzymes. In: Ortiz de Montellano P. (eds) Cytochrome P450. Springer, Cham. https://doi.org/10.1007/978-3-319-12108-6_5
 
 S. Purser, P. R. Moore, S. Swallow, and V. Gouverneur, Fluorine in medicinal chemistry. Chem. Soc. Rev., 2008. 37(2): 320-330. DOI: 10.1039/B610213C.

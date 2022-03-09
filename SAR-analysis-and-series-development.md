@@ -42,6 +42,7 @@ Presence of a C=N within the ketoxime group gives rise to geometric isomerism an
 
 
 References
+
 Shafiei, M., Peyton, L., Hashemzadeh, M. and Foroumadi, A., 2020. History of the development of antifungal azoles: A review on structures, SAR, and mechanism of action. Bioorganic Chemistry, 104, p.104240.
 
 Correia M., Hollenberg P. (2015) Inhibition of Cytochrome P450 Enzymes. In: Ortiz de Montellano P. (eds) Cytochrome P450. Springer, Cham. https://doi.org/10.1007/978-3-319-12108-6_5

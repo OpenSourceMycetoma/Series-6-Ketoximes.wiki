@@ -2,5 +2,4 @@ It has been proposed that the possible mechanism of action of ketoximes is very 
 
 Azole drugs with a known mechanism of action serve as a background and biological prerequisite to the series. 
 Inhibition of the biosynthetic pathway leads to fungal cell wall damage, creating pores and eventually leading to cell lysis at later stages.
-
-Crystall structure of the active mycetoma molecule with the target enzyme will be obtained in the near future.
+X-ray structure of the active ketoxime or fenarimol molecule with Mycetoma CYP51 will be hopefully be obtained in the near future.
